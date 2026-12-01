@@ -12,6 +12,8 @@
 
 实践用的个人修改隔离在 `homework/chenlingxiang` 分支，`main` 保留小组基线。
 
+![小组 Organization 仓库](images/02-group-repo.png)
+
 ![本地仓库、分支与提交号](images/02-repo-info.png)
 
 ## 2. 当前版本与作业表格的差异

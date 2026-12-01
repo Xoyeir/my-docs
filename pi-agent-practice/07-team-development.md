@@ -67,6 +67,8 @@ https://github.com/Learning-Rate-LR/pi-hunnu-2026/pull/3
 
 评审请求已发送给 `Jing-Zhan`。
 
+![PR #3 与评审请求](images/07-pr-3.png)
+
 ## 4. 测试记录
 
 ```text
