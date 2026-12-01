@@ -1,0 +1,59 @@
+flowchart LR
+  subgraph Foundation["基础层"]
+    chord["chord<br/>组合运行时"]
+    tui["tui<br/>终端界面"]
+    telemetry["telemetry<br/>遥测与 schema"]
+    schema["schema<br/>内嵌于 telemetry / ai"]
+  end
+
+  subgraph Runtime["运行时与能力层"]
+    ai["ai<br/>模型与 API"]
+    durable["durable<br/>持久运行时"]
+    env["env<br/>内嵌于 agent / coding-agent"]
+  end
+
+  subgraph AgentLayer["Agent 层"]
+    agent["agent<br/>循环、工具、状态"]
+  end
+
+  subgraph Transport["传输与会话层"]
+    sqlite["session-backends/sqlite-node"]
+    protocol["protocol"]
+    client["client"]
+    server["server"]
+  end
+
+  subgraph CLI["应用层"]
+    codingAgent["coding-agent<br/>CLI 与交互界面"]
+  end
+
+  externalMCP["mcp<br/>外部扩展"]
+  missingCodeMode["codemode<br/>当前版本不存在"]
+
+  ai --> telemetry
+  durable --> chord
+  durable --> ai
+  agent --> chord
+  agent --> ai
+  agent --> telemetry
+  sqlite --> agent
+  sqlite --> ai
+  protocol --> chord
+  client --> chord
+  client --> protocol
+  server --> chord
+  server --> agent
+  server --> protocol
+  codingAgent --> chord
+  codingAgent --> agent
+  codingAgent --> ai
+  codingAgent --> tui
+  codingAgent --> client
+  codingAgent --> protocol
+  codingAgent --> server
+  schema -.-> telemetry
+  schema -.-> ai
+  env -.-> agent
+  env -.-> codingAgent
+  externalMCP -.-> codingAgent
+  missingCodeMode -.-> codingAgent

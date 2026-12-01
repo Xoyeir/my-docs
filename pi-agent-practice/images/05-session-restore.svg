@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="624" height="888" viewBox="0 0 624 888">
+<rect width="100%" height="100%" fill="#11161c"/>
+<g font-family="Cascadia Mono, Consolas, monospace" font-size="16" xml:space="preserve">
+<text x="24" y="44" fill="#e8edf2">                 ┌───────────────────────┐</text>
+<text x="24" y="64" fill="#e8edf2">                 │ A 阶段结束 历史中已有 │</text>
+<text x="24" y="84" fill="#e8edf2">                 │   handoff.txt 内容    │</text>
+<text x="24" y="104" fill="#e8edf2">                 └───────────┬───────────┘</text>
+<text x="24" y="124" fill="#e8edf2">                             │</text>
+<text x="24" y="144" fill="#e8edf2">                             ▼</text>
+<text x="24" y="164" fill="#e8edf2">                      ╭────────────╮</text>
+<text x="24" y="184" fill="#e8edf2">                      │ 如何继续？ │</text>
+<text x="24" y="204" fill="#e8edf2">                      ╰──────┬─────╯</text>
+<text x="24" y="224" fill="#e8edf2">              ┌──────────────┴──────────────┐</text>
+<text x="24" y="244" fill="#e8edf2">              ▼node .../cli.js -c           ▼/new</text>
+<text x="24" y="264" fill="#e8edf2">    ┌──────────────────┐          ┌──────────────────┐</text>
+<text x="24" y="284" fill="#e8edf2">    │ SessionManager.  │          │ 创建空历史新会话 │</text>
+<text x="24" y="304" fill="#e8edf2">    │ continueRecent() │          └─────────┬────────┘</text>
+<text x="24" y="324" fill="#e8edf2">    └─────────┬────────┘                    │</text>
+<text x="24" y="344" fill="#e8edf2">              │                             │</text>
+<text x="24" y="364" fill="#e8edf2">              ▼                             ▼</text>
+<text x="24" y="384" fill="#e8edf2"> ┌────────────────────────┐   ┌──────────────────────────┐</text>
+<text x="24" y="404" fill="#e8edf2"> │ 打开最近 session jsonl │   │ 用户输入相同 README 请求 │</text>
+<text x="24" y="424" fill="#e8edf2"> └────────────┬───────────┘   └─────────────┬────────────┘</text>
+<text x="24" y="444" fill="#e8edf2">              │                             │</text>
+<text x="24" y="464" fill="#e8edf2">              ▼                             ▼</text>
+<text x="24" y="484" fill="#e8edf2">      ┌──────────────┐           ┌────────────────────┐</text>
+<text x="24" y="504" fill="#e8edf2">      │ 恢复历史消息 │           │ 请求模型：仅新请求 │</text>
+<text x="24" y="524" fill="#e8edf2">      └───────┬──────┘           └──────────┬─────────┘</text>
+<text x="24" y="544" fill="#e8edf2">              │                             │</text>
+<text x="24" y="564" fill="#e8edf2">              ▼                             ▼</text>
+<text x="24" y="584" fill="#e8edf2">  ┌──────────────────────┐      ┌──────────────────────┐</text>
+<text x="24" y="604" fill="#e8edf2">  │ 用户输入 README 请求 │      │ 不知道 river-LR-7319 │</text>
+<text x="24" y="624" fill="#e8edf2">  └───────────┬──────────┘      │  可能要求重新读文件  │</text>
+<text x="24" y="644" fill="#e8edf2">              │                 └──────────────────────┘</text>
+<text x="24" y="664" fill="#e8edf2">              │</text>
+<text x="24" y="684" fill="#e8edf2">              ▼</text>
+<text x="24" y="704" fill="#e8edf2">  ┌──────────────────────┐</text>
+<text x="24" y="724" fill="#e8edf2">  │ 请求模型：历史消息 + │</text>
+<text x="24" y="744" fill="#e8edf2">  │        新请求        │</text>
+<text x="24" y="764" fill="#e8edf2">  └───────────┬──────────┘</text>
+<text x="24" y="784" fill="#e8edf2">              │</text>
+<text x="24" y="804" fill="#e8edf2">              ▼</text>
+<text x="24" y="824" fill="#e8edf2">┌──────────────────────────┐</text>
+<text x="24" y="844" fill="#e8edf2">│ 回答可包含 river-LR-7319 │</text>
+<text x="24" y="864" fill="#e8edf2">└──────────────────────────┘</text>
+</g>
+</svg>

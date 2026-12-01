@@ -1,0 +1,25 @@
+sequenceDiagram
+  actor User as 用户
+  participant UI as interactive-mode.ts
+  participant Session as AgentSession
+  participant Agent as Agent / agent-loop
+  participant AI as ai 适配器
+  participant Remote as 远程模型
+  participant Read as read 工具
+
+  User->>UI: 提交 read handoff.txt 请求
+  UI->>Session: session.prompt(text)
+  Session->>Agent: agent.prompt(messages)
+  Agent->>AI: streamFunction(model, context)
+  AI->>Remote: 模型请求（含 read 工具定义）
+  Remote-->>AI: toolCall(read, handoff.txt)
+  AI-->>Agent: 流式消息/message_end
+  Agent->>Read: execute(path)
+  Read-->>Agent: toolResult(文件内容)
+  Agent->>Agent: currentContext.messages.push(result)
+  Agent->>AI: 第二轮 streamFunction
+  AI->>Remote: 请求中附带 toolResult
+  Remote-->>AI: 最终文本回复
+  AI-->>Agent: message_update / message_end
+  Agent-->>UI: 事件转发
+  UI-->>User: 显示最终回复

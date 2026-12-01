@@ -1,0 +1,14 @@
+flowchart TD
+  A["A 阶段结束<br/>历史中已有 handoff.txt 内容"] --> B{"如何继续？"}
+
+  B -->|"node .../cli.js -c"| C["SessionManager.continueRecent()"]
+  C --> D["打开最近 session jsonl"]
+  D --> E["恢复历史消息"]
+  E --> F["用户输入 README 请求"]
+  F --> G["请求模型：历史消息 + 新请求"]
+  G --> H["回答可包含 river-LR-7319"]
+
+  B -->|"/new"| I["创建空历史新会话"]
+  I --> J["用户输入相同 README 请求"]
+  J --> K["请求模型：仅新请求"]
+  K --> L["不知道 river-LR-7319<br/>可能要求重新读文件"]
