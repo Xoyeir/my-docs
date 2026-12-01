@@ -66,6 +66,7 @@ https://github.com/Learning-Rate-LR/pi-hunnu-2026/pull/3
 ```
 
 评审请求已发送给 `Jing-Zhan`。
+PR 负责人已设为 `Xoyeir`。
 
 ![PR #3 与评审请求](images/07-pr-3.png)
 
