@@ -84,6 +84,8 @@ current npm: 11.11.0
 这是评测包声明要求 pnpm，不影响本次根项目构建。安装日志保留在源码仓库的
 `practice-evidence/03-install.log`。
 
+![依赖安装退出码与 EBADENGINE 警告](images/03-install-output.png)
+
 ## 4. 第一次构建与问题
 
 首次执行：
