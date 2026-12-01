@@ -4,6 +4,7 @@
 
 - 课程版基线：`1e0fe20497ede31346957636d1ee38a2e61f69d0`
 - 个人候选提交：`cf9ceed`
+- 对应 PR：https://github.com/Learning-Rate-LR/pi-hunnu-2026/pull/3
 - 小组交付版本：待 PR 合并后填写 tag 或完整提交号
 
 ## 2. 交付说明
@@ -68,6 +69,5 @@ node .\packages\coding-agent\dist\bundle\cli.js `
 - 需求 Issue
 - Organization Project
 - 任务 Issue
-- 分支 PR
-- 非实现者复验
-- 固定交付提交号或 tag
+- 非实现者复验留言
+- PR 合并后的固定交付提交号或 tag

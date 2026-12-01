@@ -23,6 +23,9 @@
 | 边界与回归复验 | 非实现者 | 验收记录 | 待交付版本 |
 | Project 看板流转 | 全组 | Todo / In progress / In review / Done | 待 Project 创建 |
 
+GitHub 当前关闭仓库 Issues，因此需求 Issue 和任务 Issue 都无法创建。个人已在
+`Xoyeir/my-docs` 保存两份正文草案，等组长启用 Issues 后即可粘贴创建。
+
 ## 3. 当前分支
 
 ```text
@@ -49,6 +52,20 @@ cf9ceed
 - `packages/coding-agent/test/recent-prompts.test.ts`
 - `practice4.txt`
 - `handoff.txt`
+
+已推送分支：
+
+```text
+origin/homework/chenlingxiang
+```
+
+PR：
+
+```text
+https://github.com/Learning-Rate-LR/pi-hunnu-2026/pull/3
+```
+
+评审请求已发送给 `Jing-Zhan`。
 
 ## 4. 测试记录
 
